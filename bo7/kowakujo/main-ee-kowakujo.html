@@ -200,7 +200,7 @@
                 tile.onclick = () => {
                     board[i] = board[i] === 1 ? 0 : 1;
                     renderBoard();
-                    display.innerText = "Wprowadź wzór i kliknij Rozwiąż";
+                    display.innerText = "Wprowadź aktualny wzór z gry i kliknij Rozwiąż";
                 };
                 container.appendChild(tile);
             });
@@ -208,13 +208,21 @@
 
         document.getElementById('solve-btn').onclick = () => {
             const sol = solveScrolls(board);
-            display.innerHTML = sol ? `Kliknij pola: <strong>${sol.join(', ')}</strong>` : "Brak rozwiązania.";
+            if (sol) {
+                if (sol.length === 0) {
+                    display.innerHTML = "<span class='text-red'>Wszystkie zwoje są już wciśnięte!</span>";
+                } else {
+                    display.innerHTML = `Kliknij zwoje w grze: <strong>${sol.join(', ')}</strong>`;
+                }
+            } else {
+                display.innerHTML = "Brak rozwiązania. Upewnij się, że dobrze odwzorowałeś zwoje z gry.";
+            }
         };
 
         document.getElementById('reset-btn').onclick = () => {
             board = [0, 0, 0, 0, 0, 0, 0, 0, 0];
             renderBoard();
-            display.innerText = "Wprowadź wzór i kliknij Rozwiąż";
+            display.innerText = "Wprowadź aktualny wzór z gry i kliknij Rozwiąż";
         };
 
         function toggle(b, i) {
@@ -228,7 +236,8 @@
             for(let m=0; m<512; m++) {
                 let b = [...start], moves = [];
                 for(let i=0; i<9; i++) if(m&(1<<i)) { toggle(b, i); moves.push(i+1); }
-                if(b.every(v => v===1)) return moves;
+                // NAPRAWA: Zmieniono v===1 na v===0, ponieważ celem jest wciśnięcie wszystkich zwojów (stan 0 / IN)
+                if(b.every(v => v===0)) return moves;
             }
             return null;
         }
