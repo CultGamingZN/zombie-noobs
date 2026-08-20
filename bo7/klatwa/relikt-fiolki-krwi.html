@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Fiolki Krwi - Ashes Of The Damned | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -22,12 +23,12 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Musisz mieć ukończone główne zadanie Ashes Of The Damned. Mecz musisz właczyć na poziomie Tier 2. Wyzwanie będzie aktywne od rundy 60+.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/fiolki_krwi.webp" alt="Relikt Fiolki Krwi" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/fiolki_krwi.webp" alt="Relikt Fiolki Krwi" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -38,19 +39,19 @@
                 <li><strong>Gdzie szukać?:</strong> Telefon spawnuje się tylko w jednym miejscu naraz. Gdy dzwoni, usłyszysz go z daleka – jest ekstremalnie głośny. Sprawdzaj te lokacje:</li>
                 <ul>
                     <li>Janus Towers Plaza: Pokój serwerowy w punkcie startowym.</li>
-                    <img src="img/fiolki_krwi01.webp" alt="Bębny w Kuchni" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/fiolki_krwi01.webp" alt="Bębny w Kuchni" class="guide-img">
                     <li>Zarya Cosmodrome: Pokój kontrolny.</li>
-                    <img src="img/fiolki_krwi02.webp" alt="Bębny w Kuchni" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/fiolki_krwi02.webp" alt="Bębny w Kuchni" class="guide-img">
                     <li>Blackwater Lake: Szopa z narzędziami.</li>
-                    <img src="img/fiolki_krwi03.webp" alt="Bębny w Kuchni" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/fiolki_krwi03.webp" alt="Bębny w Kuchni" class="guide-img">
                     <li>Vandorn Farm: Stół na parterze domu.</li>
-                    <img src="img/fiolki_krwi04.webp" alt="Bębny w Kuchni" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/fiolki_krwi04.webp" alt="Bębny w Kuchni" class="guide-img">
                     <li>Ashwood: Targowisko lub sklep Hargroves Mercantile.</li>
-                    <img src="img/fiolki_krwi05.webp" alt="Bębny w Kuchni" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/fiolki_krwi05.webp" alt="Bębny w Kuchni" class="guide-img">
                     <li>Exit 115: Stacja paliw lub bar w Dinerze.</li>
-                    <img src="img/fiolki_krwi06.webp" alt="Bębny w Kuchni" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/fiolki_krwi06.webp" alt="Bębny w Kuchni" class="guide-img">
                     <li>Lost Cabins: Jedna z chatek między Ashwood a jeziorem.</li>
-                    <img src="img/fiolki_krwi07.webp" alt="Bębny w Kuchni" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/fiolki_krwi07.webp" alt="Bębny w Kuchni" class="guide-img">
             </ul>
                 <li><strong>Interakcja:</strong> Musisz podejść do dzwoniącego telefonu i przytrzymać przycisk interakcji (spamowanie przycisku może pomóc). Telefon zacznie lewitować, a Ty usłyszysz śmiech Mr Peaks.</li>
             </ul>
@@ -90,27 +91,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

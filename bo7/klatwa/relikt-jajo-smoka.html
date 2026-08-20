@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Jajo Smoka - Kowakujo | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -22,12 +23,12 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Aby w ogóle móc aktywować to zadanie, musisz grać w trybie Klątwa na poziomie Tier 2 lub wyższym. Gorąco polecam Tier 3, żeby mieć dostęp do 4. poziomu ulepszenia w maszynie Pack-a-Punch – bez tego boss Was zmiecie.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/jajo_smoka.webp" alt="Relikt Jajo Smoka" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/jajo_smoka.webp" alt="Relikt Jajo Smoka" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -60,7 +61,7 @@
                 <li><strong>Zamek:</strong> Na przeciw perka PHD</li>
             </ul>
             <p class="text-red"><strong>Wskazówka:</strong> Uderzaj najpierw te symbole, które mają wokół siebie elektryczną aurę. Gdy uderzysz poprawnie, zmienią kolor na czerwony.</p>
-            <img src="img/jajo_smoka01.webp" alt="Relikt Jajo Smoka" class="guide-img">
+            <img loading="lazy" decoding="async" src="img/jajo_smoka01.webp" alt="Relikt Jajo Smoka" class="guide-img">
         </div>
 
         <!-- KROK 4 -->
@@ -89,27 +90,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

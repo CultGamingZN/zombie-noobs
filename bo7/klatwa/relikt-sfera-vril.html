@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Sfera Vril - Ashes Of The Damned | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -22,12 +23,12 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Musisz mieć ukończone główne zadanie na mapie Ashes Of The Damned. Musisz grać na poziomie Tier 1. Wyzwanie rozpocznie się od rundy 40+.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/sfera_vril.webp" alt="Relikt Sfera Vril" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/sfera_vril.webp" alt="Relikt Sfera Vril" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -37,7 +38,7 @@
         
         <!-- KROK 2 -->
         <div class="step-card">
-            <h3><input type="checkbox" id="krok2"> <span>KROK 2: Płapka na Doppleghasta:</span></h3>
+            <h3><input type="checkbox" id="krok2"> <span>KROK 2: Pułapka na Doppelghasta</span></h3>
             <p>To zadanie wymaga nieco zręczności:</p>
             <ul>
                 <li>Znajdź Doppleghast i zwab go w okolice dowolnego Jump pad (Platforma do skakania).</li>
@@ -45,7 +46,7 @@
                 <li>Użyj platformy (wystrzel się w górę) dokładnie wtedy, gdy Doppleghast na niej stoi. Jeśli zrobisz to dobrze, platforma go zabije, a Ty usłyszysz złowieszczy śmiech Mr. Peaks.</li>
             </ul>
             
-            <img src="img/sfera_vril01.webp" alt="Bębny w Kuchni" class="guide-img">
+            <img loading="lazy" decoding="async" src="img/sfera_vril01.webp" alt="Bębny w Kuchni" class="guide-img">
         </div>
 
         <!-- KROK 3 -->
@@ -84,27 +85,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

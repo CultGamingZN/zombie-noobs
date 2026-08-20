@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Rysunek Samanthy - Ashes Of The Damned | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -22,25 +23,25 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Musisz mieć ukończone zadanie główne Ashes Of The Damned. Mecz musisz rozpocząć na Tier 1. Wyzwanie aktywuje się od rundy 40+.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/rysunek_samanthy.webp" alt="Relikt Rysunek Samanthy" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/rysunek_samanthy.webp" alt="Relikt Rysunek Samanthy" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
             <h3><input type="checkbox" id="krok1"> <span>KROK 1: Rytuał karmienia Chompy’ego:</span></h3>
             <p>Twoim głównym celem jest Chompy Bin. Możesz go znaleźć w kilku miejscach: Vandon Farm, Exit 115's Diner, Blackwater Lake, Janus Towers Plaza lub Zarya Cosmodrome. 
                 Musisz "nakarmić" kosz bronią o każdym stopniu rzadkości w ściśle określonej kolejności. Nie możesz wrzucać mu granatów ani sprzętu aby nie zespuć zadania!:</p>
-            <img src="img/rysunek_samanthy01.webp" alt="Pałeczka w Workshop" class="guide-img">
+            <img loading="lazy" decoding="async" src="img/rysunek_samanthy01.webp" alt="Pałeczka w Workshop" class="guide-img">
             <ul>
                 <li><strong>Common (Szara):</strong> Wrzuć swój startowy pistolet Jäger 45 (nie ulepszaj go!).</li>
                 <li><strong>Uncommon (Zielona):</strong> Znajdź lub ulepsz dowolną broń do tego poziomu i oddaj ją koszowi.</li>
                 <li><strong>Rare (Niebieska):</strong> Wrzuć swoją trzecią broń o jeszcze wyższym stopniu rzadkości.</li>
                 <li><strong>Epic (Fioletowa):</strong> Wrzuć swoją czwartą broń o najwyższym stopniu rzadkości.</li>
-                <li><strong>Legendary (Złota):</strong> Ostatnią brońią musi być Raygun/Raygun Mark II. Dopiero na rundzie 40!</li>
+                <li><strong>Legendary (Złota):</strong> Ostatnią bronią musi być Ray Gun lub Ray Gun Mark II. Możesz ją oddać dopiero w 40. rundzie.</li>
             </ul>
             <p class="text-red"><strong>PRO TIP:</strong> Wykonaj te kroki przed 40. rundą, bo potem znalezienie broni o niskiej rzadkości graniczy z cudem.</p>
         </div>
@@ -63,7 +64,7 @@
             <ul>
                 <li><strong>Wyzwanie:</strong> Musisz przetrwać 5 fal zombie.</li>
                 <li><strong>Klątwa:</strong> Ammo Caches (Skrzynie z amunicją) oraz bonusy Max Ammo (Maksimum Amunicji) są całkowicie wyłączone na czas próby!</li>
-                <li><strong>HVTs:</strong>W 3. i 5. fali zaatakują Cię potężne cele HVT Doppelghast.</li>
+                <li><strong>HVT:</strong> W 3. i 5. fali zaatakują Cię potężne cele HVT Doppelghast.</li>
                 <li><strong>Strategia:</strong> Zabierz ze sobą Necrofluid Gauntlet, bo ma ona nielimitowaną amunicję.</li>
             </ul>
             <p class="text-red"><strong>PRO TIP:</strong> Wykup też Mule Kick (Kopnięcie Muła), żeby mieć zapasową trzecią broń.</p>
@@ -83,27 +84,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

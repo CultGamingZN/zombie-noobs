@@ -1,2 +1,3 @@
-# zombie-noobs
-Oficialna strona Zombies Noobs - Poradniki Call Of Duty Zombies
+# Zombie Noobs
+
+Oficjalna strona społeczności Zombie Noobs — polskie poradniki do Call of Duty Zombies.

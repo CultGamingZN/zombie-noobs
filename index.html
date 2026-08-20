@@ -3,88 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zombie Noobs - Call Of Duty Zombies Archiwum</title>
+    <meta name="description" content="Polskie archiwum poradników, Easter Eggów, reliktów i znajdziek do Call of Duty Zombies.">
+    <meta name="theme-color" content="#070706">
+    <title>Zombie Noobs | Polskie archiwum Call of Duty Zombies</title>
+    <link rel="icon" href="img/Zombie_Noobs_Logo.png" type="image/png">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 <div class="container">
-    
-    <nav>
-        <a href="index.html" class="nav-logo">Zombie Noobs</a>
+    <nav aria-label="Główna nawigacja">
+        <a href="index.html" class="nav-logo" aria-label="Zombie Noobs — strona główna">Zombie Noobs</a>
         <div class="nav-links">
-            <a href="index.html">Start</a>
-            <a href="index.html#gry">Gry</a>
-            <a href="https://discord.gg/th9mhnGWep" target="_blank">Discord</a>
+            <a href="#home">Start</a>
+            <a href="#gry">Archiwum</a>
+            <a href="https://discord.gg/th9mhnGWep" target="_blank" rel="noopener noreferrer">Discord</a>
         </div>
     </nav>
 
     <header id="home" class="hero">
-        <img src="img/Zombie_Noobs_Logo.png" alt="Zombie Noobs Logo" class="main-logo">
-        
-        <h1>Centrum <span class="text-red">Call of Duty</span> Zombies</h1>
-        <p>Twoje archiwum dla COD ZOMBIES. Przeglądaj mapy, wykonuj Easter Eggi z naszymi poradnikami, zbieraj ukryte dane i znajdź ekipę na naszym serwerze Discord.</p>
-        
-        <a href="https://discord.gg/th9mhnGWep" target="_blank" class="btn-neon">Dołącz do serwera Discord</a>
+        <img src="img/Zombie_Noobs_Logo.png" alt="Zombie Noobs" class="main-logo" width="1920" height="1080">
+        <p class="eyebrow">Polskie centrum operacyjne</p>
+        <h1>Przetrwaj.<br><span class="text-red">Odkryj wszystko.</span></h1>
+        <p>Poradniki do głównych i pobocznych Easter Eggów, lokalizacje danych oraz relikty trybu Klątwa — zebrane w jednym, czytelnym archiwum Call of Duty Zombies.</p>
+
+        <div class="hero-actions">
+            <a href="bo7/mapy-bo7.html" class="btn-neon">Otwórz archiwum BO7</a>
+            <a href="https://discord.gg/th9mhnGWep" target="_blank" rel="noopener noreferrer" class="btn-ghost">Dołącz do ekipy</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Zawartość archiwum">
+            <div class="hero-stat"><strong>5</strong><span>map BO7</span></div>
+            <div class="hero-stat"><strong>30</strong><span>poradniki do reliktów</span></div>
+            <div class="hero-stat"><strong>PL</strong><span>instrukcje krok po kroku</span></div>
+        </div>
     </header>
 
-<section id="status-poradnikow" style="background: var(--bg-lighter); padding: 30px; border-radius: 12px; margin: 40px auto; max-width: 800px; border: 1px solid #333;">
-    <h2 style="text-align: center; color: var(--text-light); margin-bottom: 20px;">Aktualnie Dostępne Poradniki</h2>
-    <div style="display: flex; flex-direction: column; gap: 10px;">
-        
-        <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #222;">
-            <span>BO7 Kowakujo (Standard)</span>
-            <span style="color: var(--neon-blue); font-weight: bold;">✔ DOSTĘPNE</span>
-        </div>
-        
-        <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #222;">
-            <span>Pozostałe mapy (Standard)</span>
-            <span style="color: var(--text-muted); font-style: italic;">W przygotowaniu...</span>
-        </div>
-
-        <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px;">
-            <span>Tryb "Klątwa"</span>
-            <span style="color: var(--neon-blue); font-weight: bold;">✔ DOSTĘPNE</span>
-        </div>
-
-         <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px;">
-            <span>BO7 Ashes Of The Damned: Słuchawki, Dokumenty, Artefakty, Dzienniki Audio</span>
-            <span style="color: var(--neon-blue); font-weight: bold;">✔ DOSTĘPNE</span>
-        </div>
-        
-    </div>
-</section>
-
-    <section id="gry">
-        <h2>Wybierz Część Gry</h2>
-        <div class="grid-container grid-center">
-            
-            <div class="card card-limited">
-                <img src="img/Black_Ops_7_Zombies.webp" alt="Black Ops 7 Zombies">
-                <div class="card-content">
-                    <h3>Black Ops 7 Zombies</h3>
-                    <p>Odkryj tajemnice najnowszej odsłony. Archiwum map, easter eggów i dokumentów.</p>
-                    <a href="bo7/mapy-bo7.html" class="btn-small">Przeglądaj mapy</a>
-                </div>
+    <main>
+        <section id="status-poradnikow" class="guide-status">
+            <div class="section-heading">
+                <p class="section-kicker">Stan archiwum</p>
+                <h2>Gotowe do akcji</h2>
+                <p>Najważniejsze operacje są już opisane, a kolejne akta trafiają do bazy wraz z rozwojem projektu.</p>
             </div>
 
-        </div>
-    </section>
+            <div class="status-grid">
+                <article class="status-item">
+                    <strong>Kowakujo — standard</strong>
+                    <p>Główny Easter Egg, zadania poboczne, słuchawki i komplet danych.</p>
+                    <span class="status-label">● Dostępne</span>
+                </article>
+                <article class="status-item">
+                    <strong>Tryb Klątwa</strong>
+                    <p>Rozbudowana baza reliktów dla wszystkich pięciu map Black Ops 7.</p>
+                    <span class="status-label">● Dostępne</span>
+                </article>
+                <article class="status-item status-item--partial">
+                    <strong>Ashes of the Damned</strong>
+                    <p>Dostępne są słuchawki, dokumenty, artefakty i dzienniki audio. Poradniki Easter Eggów nie zostały jeszcze opublikowane.</p>
+                    <span class="status-label status-label--partial">◐ Częściowo dostępne</span>
+                </article>
+            </div>
+        </section>
 
-    <section id="status-panel" class="status-panel">
-        <span class="badge-beta">Beta v0.6</span>
-        <p class="status-text">
-            Strona jest obecnie w fazie <strong>BETA</strong>. Intensywnie pracujemy nad rozbudową poradników i optymalizacją czytelności. 
-            <br>Ostatnia aktualizacja: <strong>10/08/26</strong>. Dziękujemy za cierpliwość i wsparcie!
-        </p>
-    </section>
+        <section id="gry">
+            <div class="section-heading">
+                <p class="section-kicker">Wybierz teatr działań</p>
+                <h2>Wejdź do archiwum</h2>
+                <p>Wybierz mapę, rodzaj zadania albo relikt i prowadź drużynę bez błądzenia po przypadkowych źródłach.</p>
+            </div>
+
+            <div class="grid-container grid-center">
+                <article class="card card-limited">
+                    <img src="img/Black_Ops_7_Zombies.webp" alt="Operatorzy Black Ops 7 Zombies" width="1920" height="1080" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <p class="section-kicker">Aktywne archiwum</p>
+                        <h3>Black Ops 7 Zombies</h3>
+                        <p>Pięć map, poradniki fabularne, znajdźki i kompletna sekcja reliktów trybu Klątwa.</p>
+                        <a href="bo7/mapy-bo7.html" class="btn-neon">Przeglądaj mapy</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="status-panel" class="status-panel">
+            <span class="badge-beta">Beta v0.7</span>
+            <p class="status-text">Archiwum jest stale rozwijane i dopracowywane pod kątem czytelności. Ostatnia aktualizacja: <strong>20.08.2026</strong>.</p>
+        </section>
+    </main>
 
     <footer>
         <p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p>
-        <p class="disclaimer">
-            Niniejsza strona jest nieoficjalnym projektem fanowskim i nie jest powiązana, wspierana ani certyfikowana przez Activision Publishing, Inc. 
-            Wszelkie nazwy gier, logotypy, grafiki oraz materiały wideo użyte na stronie są własnością intelektualną ich odpowiednich właścicieli (Activision Publishing, Inc.). 
-            Materiały te są wykorzystywane w celach informacyjnych oraz hobbystycznych zgodnie z zasadami dozwolonego użytku (fair use).
-        </p>
+        <p class="disclaimer">Niniejsza strona jest nieoficjalnym projektem fanowskim i nie jest powiązana, wspierana ani certyfikowana przez Activision Publishing, Inc. Nazwy gier, logotypy, grafiki i materiały wideo pozostają własnością ich odpowiednich właścicieli. Materiały są wykorzystywane w celach informacyjnych i hobbystycznych zgodnie z zasadami dozwolonego użytku.</p>
     </footer>
 </div>
 </body>

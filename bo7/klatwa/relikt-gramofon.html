@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Gramofon - Kowakujo | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -22,12 +23,12 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Ten relikt wymaga wyczucia rytmu i pewnego oka. Możecie go zdobyć na dowolnym poziomie klątwy.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/gramofon.webp" alt="Relikt Gramofon" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/gramofon.webp" alt="Relikt Gramofon" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -41,10 +42,10 @@
             <!-- Układ dwóch zdjęć obok siebie dla Kroku 1 -->
             <div class="card-details">
                 <div class="card-column">
-                    <img src="img/palka01.webp" alt="Pałeczka w Gate House" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/palka01.webp" alt="Pałeczka w Gate House" class="guide-img">
                 </div>
                 <div class="card-column">
-                    <img src="img/palka02.webp" alt="Pałeczka w Workshop" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/palka02.webp" alt="Pałeczka w Workshop" class="guide-img">
                 </div>
             </div>
         </div>
@@ -60,8 +61,6 @@
             </ul>
             <p class="text-red"><strong>PRO TIP:</strong> Nagrajcie tę ostatnią sekwencję telefonem, żeby się nie pomylić!</p>
             
-            <!-- Grafika dla bębnów z Kroku 2 -->
-            <img src="img/gramofon_krok2.webp" alt="Bębny w Kuchni" class="guide-img">
         </div>
 
         <!-- KROK 3 -->
@@ -70,7 +69,7 @@
             <p>Po poprawnym ukończeniu trzech sekwencji obok Was pojawi się portal.</p>
             <ul>
                 <li><strong>UWAGA:</strong> Zanim wejdziecie, musicie mieć Karabin snajperski. W tym wyzwaniu tylko ta broń zadaje obrażenia!</li>
-                <li>Polecam ulepszyć snajperkę Ion w maszynie Pack-a-Punch – znajdziecie ją naprzeciwko samej maszyny ulepszającej P&P.</li>
+                <li>Polecam ulepszyć snajperkę Ion w maszynie Pack-a-Punch – znajdziecie ją naprzeciwko samej maszyny ulepszającej P&amp;P.</li>
             </ul>
         </div>
 
@@ -97,27 +96,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

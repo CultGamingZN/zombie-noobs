@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Pióro Prawnika - Ashes Of The Damned | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -22,12 +23,12 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Musisz ukończyć główne zadanie na mapie Ashes Of The Damned. Zadanie aktywuje się od rundy 20+.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/pioro_prawnika.webp" alt="Relikt Pióro Prawnika" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/pioro_prawnika.webp" alt="Relikt Pióro Prawnika" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -42,12 +43,12 @@
             <h3><input type="checkbox" id="krok2"> <span>KROK 2: Zapalenie trzech świec</span></h3>
             <p>Musisz odnaleźć i podpalić trzy świece ukryte na mapie. Możesz to zrobić w dowolnej kolejności, ale najlepiej zacząć od tych w Ashwood.</p>
             <ul>
-                <li><strong>Ruby Rabbit (Ashwood):</strong>Wejdź do klubu Ruby Rabbit. Świeca znajduje się w rogu, bezpośrednio pod schodami. Po prawej od JaggerNog</li>
-                <img src="img/pioro_prawnika03.webp" alt="Bębny w Kuchni" class="guide-img">
+                <li><strong>Ruby Rabbit (Ashwood):</strong> Wejdź do klubu Ruby Rabbit. Świeca znajduje się w rogu, bezpośrednio pod schodami, po prawej stronie automatu Jugger-Nog.</li>
+                <img loading="lazy" decoding="async" src="img/pioro_prawnika03.webp" alt="Świeca w klubie Ruby Rabbit" class="guide-img">
                 <li><strong>Lost Cabins (Tunel Ashwood – Blackwater Lake):</strong> Udaj się do tunelu łączącego Ashwood z jeziorem. Świeca stoi na małej szafce (szufladzie) między sofą a szafą w jednej z chat.</li>
-                <img src="img/pioro_prawnika02.webp" alt="Bębny w Kuchni" class="guide-img">
+                <img loading="lazy" decoding="async" src="img/pioro_prawnika02.webp" alt="Świeca w Lost Cabins" class="guide-img">
                 <li><strong>Van Dorn Farm:</strong> Wejdź na piętro domu na farmie. Świeca znajduje się tuż obok łóżka.</li>
-                <img src="img/pioro_pranika01.webp" alt="Bębny w Kuchni" class="guide-img">
+                <img loading="lazy" decoding="async" src="img/pioro_prawnika01.webp" alt="Świeca na Van Dorn Farm" class="guide-img">
             </ul>
             <p class="text-red"><strong>PRO TIP:</strong> Świecę na farmie zapalcie jako ostatnią, bo to tam pojawi się portal do wyzwania.</p>
         </div>
@@ -75,27 +76,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

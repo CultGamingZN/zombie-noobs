@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Kamień Skupienia - Ashes Of The Damned | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -22,12 +23,12 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Musisz mieć ukończone główne zadanie Ashes Of The Damned, aby zdobyć ten relikt. Mecz musisz właczyć na Tier 1. Wyzwanie aktywuje się od rundy 40+.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/kamien_skupienia.webp" alt="Relikt Kamień Skupienia" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/kamien_skupienia.webp" alt="Relikt Kamień Skupienia" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -41,9 +42,9 @@
             <p>Musicie zebrać dwa specyficzne przedmioty ukryte na mapie:</p>
             <ul>
                 <li><strong>Butelka od Zersa Bear:</strong> Musicie zabić Zersa bear atakiem wręcz (melee). Możecie go wcześniej osłabić strzałami, ale ostateczny cios musi zadać nóż.</li>
-                <img src="img/kamien_skupienia01.webp" alt="Bębny w Kuchni" class="guide-img">
+                <img loading="lazy" decoding="async" src="img/kamien_skupienia01.webp" alt="Bębny w Kuchni" class="guide-img">
                 <li><strong>Butelka od TED-a:</strong> Wykonujcie zadania TED-a. Po jego ukończeniu butelka wypadnie ze skrzyni z nagrodami.</li>
-                <img src="img/kamien_skupienia02.webp" alt="Bębny w Kuchni" class="guide-img">
+                <img loading="lazy" decoding="async" src="img/kamien_skupienia02.webp" alt="Bębny w Kuchni" class="guide-img">
             </ul>
             <p class="text-red"><strong>PRO TIP:</strong> Niedźwiedź zaczyna się pojawiać od rundy 16, ale możecie go przywołać, strzelając w trzy ukryte czaszki w 
                 Kosmodrom Zarya za pomocą Necrofluid Gauntlet (Rękawica Nekrofluidu – cudowna broń).</p>
@@ -54,7 +55,7 @@
             <h3><input type="checkbox" id="krok3"> <span>KROK 3: Simon Says w chacie:</span></h3>
             <ul>
                 <li>Z obiema butelkami udajcie się do Chaty na BLACKWATER i postawcie je na barze.</li>
-                <img src="img/kamien_skupienia03.webp" alt="Bębny w Kuchni" class="guide-img">
+                <img loading="lazy" decoding="async" src="img/kamien_skupienia03.webp" alt="Bębny w Kuchni" class="guide-img">
                 <li>Butelki pękną w losowej kolejności.</li>
                 <li>Zapamiętajcie tę sekwencję (nagrajcie to telefonem, jeśli pamięć zawodzi!).</li>
                 <li>Gdy butelki się odrodzą, uderzcie lub strzelcie w nie w identycznej kolejności. Jeśli zrobicie to dobrze, usłyszycie śmiech Mr Peaks.</li>
@@ -85,27 +86,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

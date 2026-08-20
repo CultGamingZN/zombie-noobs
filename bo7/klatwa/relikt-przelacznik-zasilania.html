@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Przełącznik Zasilania - Kowakujo | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -15,19 +16,19 @@
         </div>
     </nav>
 
-    <header class="guide-header guide-header-kowakujo">
+    <header class="guide-header guide-header-totenreich">
         <h1>Jak Zdobyć Relikt Przełącznik Zasilania</h1>
     </header>
 
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
-        <p>Musisz mieć ukończone główne zadanie Totenreich. Mecz możesz odpalić na dowolnym poziomie. Wyzwanie aktywuje sie na rundzie 20+.</p>
+        <p>Musisz mieć ukończone główne zadanie Totenreich. Mecz możesz rozpocząć na dowolnym poziomie. Wyzwanie aktywuje się od 20. rundy.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/przelacznik_zasilania.webp" alt="Relikt Przełącznik Zasilania" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/przelacznik_zasilania.webp" alt="Relikt Przełącznik Zasilania" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -69,7 +70,7 @@
             <ul>
                 <li><strong>Zasada próby:</strong> Wrogowie mogą zginąć TYLKO od pułapek.</li>
                 <li><strong>Strategia:</strong> Nie marnuj amunicji, bo kule nic im nie zrobią. Musisz trenować zombie (biegać w kółko, tworząc grupę) i wprowadzać je prosto w aktywne pułapki na mapie.</li>
-                <li><strong>Fale:</li>strong> Musisz przetrwać 3 fale, wybijając wszystkich przeciwników za pomocą pułapek.</li>
+                <li><strong>Fale:</strong> Musisz przetrwać 3 fale, eliminując wszystkich przeciwników za pomocą pułapek.</li>
             </ul>
         </div>
 
@@ -85,27 +86,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

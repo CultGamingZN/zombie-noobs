@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Ukończyć Horse Race - Kowakujo | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -18,7 +19,7 @@
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -27,19 +28,19 @@
             <ul>
                 <li>
                     <strong>Outer Ward (Zewnętrzny Dziedziniec):</strong> Szukaj beczki stojącej na szczycie skrzyni. Wskocz tam i zabierz marchewkę.
-                    <img src="img/kowakujo_horse42.webp" alt="Rejs" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/kowakujo_horse42.webp" alt="Rejs" class="guide-img">
                 </li>
                 <li>
                     <strong>Workshop (Warsztat):</strong> Przejdź obok miejsca, gdzie pojawia się Mystery Box. Marchewka leży w wiadrze.
-                    <img src="img/kowakujo_horse43.webp" alt="Rejs" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/kowakujo_horse43.webp" alt="Rejs" class="guide-img">
                 </li>
                 <li>
                     <strong>Kitchens (Kuchnie):</strong> Idź w stronę budynku za Blossom Tree (Kwitnące drzewo wiśni). Marchewka jest ukryta wśród kapust.
-                    <img src="img/kowakujo_horse44.webp" alt="Rejs" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/kowakujo_horse44.webp" alt="Rejs" class="guide-img">
                 </li>
                 <li>
                     <strong>Flower Garden (Ogród kwiatowy):</strong> Przejdź przez most i udaj się na dół w stronę punktu ewakuacji (Exfill). Marchewka leży w roślinności obok kwiatów.
-                    <img src="img/kowakujo_horse45.webp" alt="Rejs" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/kowakujo_horse45.webp" alt="Rejs" class="guide-img">
                 </li>
                 <li><strong>Wskazówka:</strong> Każda zebrana marchewka automatycznie pojawia się w specjalnym wiadrze w Stajniach.</li>
             </ul>
@@ -53,7 +54,7 @@
                 <li>Wejdź z nim w interakcję. Usłyszysz cytat Takeo o cierpliwości i skupieniu.</li>
                 <li>Nad wiadrem pojawi się mały, lewitujący konik – to znak, że wyścig właśnie się zaczął!</li>
             </ul>
-            <img src="img/kowakujo_horse46.webp" alt="Rejs" class="guide-img">
+            <img loading="lazy" decoding="async" src="img/kowakujo_horse46.webp" alt="Rejs" class="guide-img">
         </div>
 
         <!-- KROK 3 -->
@@ -89,26 +90,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <script>
-    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-    const pageName = window.location.pathname.split('/').pop(); 
-    
-    checkboxes.forEach(cb => {
-        const uniqueId = pageName + '-' + cb.id; 
-        const savedState = localStorage.getItem(uniqueId);
-        
-        if (savedState === 'true') cb.checked = true;
-        
-        cb.addEventListener('change', () => {
-            localStorage.setItem(uniqueId, cb.checked);
-        });
-    });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>

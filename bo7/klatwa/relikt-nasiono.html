@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jak Zdobyć Relikt Nasiono - Kowakujo | Zombie Noobs</title>
     <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" href="../../img/Zombie_Noobs_Logo.png" type="image/png">
 </head>
 <body>
 
@@ -15,19 +16,19 @@
         </div>
     </nav>
 
-    <header class="guide-header guide-header-kowakujo">
+    <header class="guide-header guide-header-astra">
         <h1>Jak Zdobyć Relikt Nasiono</h1>
     </header>
 
     <section class="guide-content">
         <a href="../mapy-bo7.html" class="btn-back-custom">← Powrót do map</a>
         <br>
-        <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+        <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
 
         <p>Wyzwanie wykonujesz w tym trybie na dowolnym poziomie trudności.</p>
         
         <!-- Główna grafika reliktu -->
-        <img src="img/nasiono.webp" alt="Relikt Nasiono" class="guide-img">
+        <img loading="lazy" decoding="async" src="img/nasiono.webp" alt="Relikt Nasiono" class="guide-img">
        
         <!-- KROK 1 -->
         <div class="step-card">
@@ -40,14 +41,14 @@
                 <li><strong>Luminarium:</strong> W małym pomieszczeniu, gdzie leżą słuchawki Mr Peaks.</li>
             </ul>
             <p class="text-red"><strong>UWAGA:</strong> Ravagers (Niszczyciele) mogą "zjeść" ten pistolet, jeśli znajdą go na ziemi! Jeśli broń zniknie, musicie zapisać grę, wyjść i wczytać ją ponownie, aby pistolet zrespił się w innym miejscu.</p>
-                    <img src="img/nasiono_mapa.webp" alt="Nasiono Mapa" class="guide-img">
+                    <img loading="lazy" decoding="async" src="img/nasiono_mapa.webp" alt="Nasiono Mapa" class="guide-img">
         </div>
         
         <!-- KROK 2 -->
         <div class="step-card">
             <h3><input type="checkbox" id="krok2"> <span>KROK 2: Matematyka Śmierci</span></h3>
             <p>To jest moment, w którym sprawdzicie swój ziomalski spokój. Musisz zabić tym konkretnym pistoletem dokładnie tyle zombie, ile wynosi numer Twojej aktualnej rundy.
-                Jeśli podniosłeś pistolet w 20. rundzie – musisz zdobyć nim równe 20 zabójst. Jeśli się pomylisz musisz pominąć rundę.</p>
+                Jeśli podniosłeś pistolet w 20. rundzie, musisz zdobyć nim dokładnie 20 zabójstw. Jeśli się pomylisz, musisz pominąć rundę.</p>
             <ul>
                 <li>Gdy zdobędziesz wymaganą liczbę zabójstw, resztę rundy musisz dokończyć inną bronią. Jeśli zrobisz to dobrze, usłyszysz śmiech Mr Peaks</li>
             </ul>
@@ -80,27 +81,11 @@
         <!-- Przyciski nawigacyjne na dole -->
         <div class="nav-buttons-bottom">
             <a href="../../index.html" class="btn-back-custom">← Powrót do strony głównej</a>
-            <a href="#" onclick="history.back(); return false;" class="btn-back-custom">← Powrót do poprzedniej strony</a>
+            <a href="../mapy-bo7.html" class="btn-back-custom" data-back data-fallback="../mapy-bo7.html">← Powrót do poprzedniej strony</a>
         </div>
     </section>
 
     <footer><p>&copy; 2026 Zombie Noobs. Wszelkie prawa zastrzeżone.</p></footer>
-
-    <!-- SKRYPTY (Checkboxy) -->
-    <script>
-        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-        const pageName = window.location.pathname.split('/').pop(); 
-        
-        checkboxes.forEach(cb => {
-            const uniqueId = pageName + '-' + cb.id; 
-            const savedState = localStorage.getItem(uniqueId);
-            
-            if (savedState === 'true') cb.checked = true;
-            
-            cb.addEventListener('change', () => {
-                localStorage.setItem(uniqueId, cb.checked);
-            });
-        });
-    </script>
+    <script src="../../script.js" defer></script>
 </body>
 </html>
